@@ -1,6 +1,6 @@
 # betterp2instances
 
-![BetterP2Instances Logo](https://github.com/OssyFlawol/betterp2instances/blob/main/better_p2_instances-01.png?raw=true)
+![BetterP2Instances Logo](better_p2_instances-01.png)
 
 > Instances that Valve should have probably provided in their sdk_content release in Portal 2. 
 
